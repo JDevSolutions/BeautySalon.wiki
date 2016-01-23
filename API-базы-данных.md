@@ -1,2 +1,2 @@
-* **static void execute(WindowEntity entity)** - для работы с запросами INSERT, UPDATE
-* **static ObservableList<? extends Base> getData(WindowEntity entity)** - для работы с запросами SELECT
+* **public static void execute(WindowEntity entity)** - для работы с запросами INSERT, UPDATE
+* **public static ObservableList<? extends Base> getData(WindowEntity entity)** - для работы с запросами SELECT
